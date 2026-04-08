@@ -1,0 +1,32 @@
+type: http_request
+model: http_request
+id: rq_FKZrS9XJGN
+createdAt: 2026-03-16T15:54:10.100792500
+updatedAt: 2026-04-02T18:46:28.238748200
+workspaceId: wk_oEztfzJCCq
+folderId: fl_booking
+authentication:
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body:
+  text: |-
+    {
+      "note": 1,
+      "comment": "la prestation s'est déroulée sans accroc"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: accept
+  value: '*/*'
+  id: null
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: null
+method: POST
+name: Review
+sortPriority: 4000.0
+url: http://${[ API ]}/bookings/2/review
+urlParameters: []

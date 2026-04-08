@@ -1,0 +1,20 @@
+type: http_request
+model: http_request
+id: rq_getUserDocumentsById
+createdAt: 2026-04-02T10:00:00
+updatedAt: 2026-04-03T10:02:26.472094300
+workspaceId: wk_oEztfzJCCq
+folderId: fl_admin
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body: {}
+bodyType: null
+description: Get documents for a user by id (admin).
+headers: []
+method: GET
+name: User documents
+sortPriority: 3000.0
+url: http://${[ API ]}/users/2/documents
+urlParameters: []

@@ -1,0 +1,20 @@
+type: http_request
+model: http_request
+id: rq_bFpyTpMAZZ
+createdAt: 2026-04-02T18:50:29.597573400
+updatedAt: 2026-04-02T18:50:36.170150500
+workspaceId: wk_oEztfzJCCq
+folderId: fl_8emZqWFnBK
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body: {}
+bodyType: null
+description: ''
+headers: []
+method: GET
+name: Users
+sortPriority: 0.0
+url: http://${[ API ]}/users
+urlParameters: []

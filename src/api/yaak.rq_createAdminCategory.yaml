@@ -1,0 +1,28 @@
+type: http_request
+model: http_request
+id: rq_createAdminCategory
+createdAt: 2026-04-03T12:00:00
+updatedAt: 2026-04-03T12:00:00
+workspaceId: wk_oEztfzJCCq
+folderId: fl_admin
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body:
+  text: |-
+    {
+      "label": "Nouvelle catégorie"
+    }
+bodyType: application/json
+description: Create a new category (admin).
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: hdr_createAdminCategory_ct
+method: POST
+name: Create category
+sortPriority: 3100.0
+url: http://${[ API ]}/admin/categories
+urlParameters: []

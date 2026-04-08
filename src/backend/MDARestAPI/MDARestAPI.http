@@ -1,0 +1,7 @@
+@MDARestAPI_HostAddress = http://localhost:5130
+
+GET {{MDARestAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+

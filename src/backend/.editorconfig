@@ -1,0 +1,78 @@
+# Top-most EditorConfig file
+root = true
+
+# Paramètres généraux pour tous les fichiers
+[*]
+indent_style = space
+indent_size = 4
+end_of_line = crlf
+charset = utf-8
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+# Règles spécifiques C#
+[*.cs]
+
+#### 1. RÈGLES DE NOMMAGE (NAMING CONVENTIONS) ####
+
+# Règle : Les champs privés doivent être en camelCase avec un underscore (_) devant
+# Ex: _userRepository
+dotnet_naming_rule.private_fields_with_underscore.symbols  = private_fields
+dotnet_naming_rule.private_fields_with_underscore.style    = prefix_underscore
+dotnet_naming_rule.private_fields_with_underscore.severity = warning
+
+dotnet_naming_symbols.private_fields.applicable_kinds           = field
+dotnet_naming_symbols.private_fields.applicable_accessibilities = private
+
+dotnet_naming_style.prefix_underscore.capitalization = camel_case
+dotnet_naming_style.prefix_underscore.required_prefix = _
+
+# Règle : Les constantes doivent être en SCREAMING_SNAKE_CASE
+# Ex: MAX_RETRY_COUNT
+dotnet_naming_rule.constants_rule.symbols  = constants
+dotnet_naming_rule.constants_rule.style    = screaming_snake
+dotnet_naming_rule.constants_rule.severity = warning
+
+dotnet_naming_symbols.constants.applicable_kinds   = field
+dotnet_naming_symbols.constants.required_modifiers = const
+
+dotnet_naming_style.screaming_snake.capitalization = all_upper
+dotnet_naming_style.screaming_snake.word_separator = _
+
+# Règle : Interfaces en PascalCase avec 'I' devant (Standard C#)
+# Ex: IUserService
+dotnet_naming_rule.interface_should_be_pascal_case.symbols  = interface
+dotnet_naming_rule.interface_should_be_pascal_case.style    = pascal_case_interface
+dotnet_naming_rule.interface_should_be_pascal_case.severity = warning
+
+dotnet_naming_symbols.interface.applicable_kinds = interface
+dotnet_naming_style.pascal_case_interface.capitalization = pascal_case
+dotnet_naming_style.pascal_case_interface.required_prefix = I
+
+# Règle : Classes, Méthodes, Propriétés en PascalCase
+# Ex: BookingController, GetBookingById, UserId
+dotnet_naming_rule.types_and_members_should_be_pascal_case.symbols  = types_and_members
+dotnet_naming_rule.types_and_members_should_be_pascal_case.style    = pascal_case
+dotnet_naming_rule.types_and_members_should_be_pascal_case.severity = warning
+
+dotnet_naming_symbols.types_and_members.applicable_kinds = class, struct, enum, delegate, method, property, event, namespace
+
+dotnet_naming_style.pascal_case.capitalization = pascal_case
+
+# Règle : Variables locales et Paramètres en camelCase
+# Ex: bookingList, userId
+dotnet_naming_rule.locals_should_be_camel_case.symbols  = locals_and_params
+dotnet_naming_rule.locals_should_be_camel_case.style    = camel_case
+dotnet_naming_rule.locals_should_be_camel_case.severity = warning
+
+dotnet_naming_symbols.locals_and_params.applicable_kinds = local, parameter
+dotnet_naming_style.camel_case.capitalization = camel_case
+
+#### 2. FORMATAGE DE BASE ####
+
+# Organiser les usings (System en premier)
+dotnet_sort_system_directives_first = true
+dotnet_separate_import_directive_groups = false
+
+# Style des accolades (sur une nouvelle ligne pour les méthodes/classes)
+csharp_new_line_before_open_brace = all

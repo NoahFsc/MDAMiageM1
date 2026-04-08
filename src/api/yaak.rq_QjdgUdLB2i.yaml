@@ -1,0 +1,23 @@
+type: http_request
+model: http_request
+id: rq_QjdgUdLB2i
+createdAt: 2026-03-18T19:40:26.823114900
+updatedAt: 2026-04-02T18:44:40.866143
+workspaceId: wk_oEztfzJCCq
+folderId: fl_booking
+authentication:
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body: {}
+bodyType: null
+description: ''
+headers:
+- enabled: true
+  name: accept
+  value: '*/*'
+  id: null
+method: GET
+name: Notes user
+sortPriority: 5000.0
+url: http://${[ API ]}/bookings/users/1
+urlParameters: []

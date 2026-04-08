@@ -1,0 +1,23 @@
+type: http_request
+model: http_request
+id: rq_3VXZt55HyM
+createdAt: 2026-03-31T19:52:40.712375600
+updatedAt: 2026-04-02T18:50:30.732741500
+workspaceId: wk_oEztfzJCCq
+folderId: fl_8emZqWFnBK
+authentication:
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body: {}
+bodyType: null
+description: ''
+headers:
+- enabled: true
+  name: accept
+  value: '*/*'
+  id: null
+method: GET
+name: User
+sortPriority: 4000.0
+url: http://${[ API ]}/users/1
+urlParameters: []

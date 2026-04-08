@@ -1,0 +1,28 @@
+type: http_request
+model: http_request
+id: rq_deleteUserMe
+createdAt: 2026-02-16T21:34:00
+updatedAt: 2026-04-02T18:50:30.718157900
+workspaceId: wk_oEztfzJCCq
+folderId: fl_8emZqWFnBK
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body:
+  text: |-
+    {
+      "password": "Password123"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: WqVWFtRSBS
+method: DELETE
+name: Me
+sortPriority: 3000.0
+url: http://${[ API ]}/users/me
+urlParameters: []

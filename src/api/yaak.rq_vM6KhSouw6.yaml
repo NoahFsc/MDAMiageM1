@@ -1,0 +1,23 @@
+type: http_request
+model: http_request
+id: rq_vM6KhSouw6
+createdAt: 2026-03-04T14:12:04.276690100
+updatedAt: 2026-03-27T13:00:21.998040600
+workspaceId: wk_oEztfzJCCq
+folderId: fl_beV7bvAdhs
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+bodyType: null
+description: ''
+headers: []
+method: DELETE
+name: Listing
+sortPriority: 8000.0
+url: http://${[ API ]}/listings/1
+urlParameters:
+- enabled: true
+  name: ''
+  value: ''
+  id: 84Z46e7EjE

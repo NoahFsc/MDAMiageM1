@@ -1,0 +1,53 @@
+type: http_request
+model: http_request
+id: rq_wrduYTM7g5
+createdAt: 2026-03-04T14:09:21.873644700
+updatedAt: 2026-04-02T18:47:54.417301600
+workspaceId: wk_oEztfzJCCq
+folderId: fl_beV7bvAdhs
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body:
+  form:
+  - enabled: true
+    id: MZd9ZTVsjt
+    name: title
+    value: Perceuse sans fil Bosch - MISE À JOUR
+  - enabled: true
+    id: 8RXNqrqyi4
+    name: details
+    value: Perceuse visseuse 18V avec 2 batteries et chargeur. État neuf.
+  - enabled: true
+    id: depot1
+    name: depots[]
+    value: HOME
+  - enabled: true
+    id: depot2
+    name: depots[]
+    value: PUBLIC_PLACE
+  - enabled: true
+    id: timeslot1
+    name: timeslots[]
+    value: AFTERNOON
+  - enabled: true
+    id: timeslot2
+    name: timeslots[]
+    value: WEEKEND
+  - enabled: true
+    id: 2chNKGuqID
+    name: ''
+    value: ''
+bodyType: multipart/form-data
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: multipart/form-data
+  id: zEiRreWdTh
+method: PUT
+name: Listing edit infos
+sortPriority: 2333.3333333333335
+url: http://${[ API ]}/listings/1
+urlParameters: []

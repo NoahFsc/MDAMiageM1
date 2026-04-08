@@ -1,0 +1,20 @@
+type: http_request
+model: http_request
+id: rq_getAdminStats
+createdAt: 2026-03-27T12:00:00
+updatedAt: 2026-04-02T18:41:11.910410100
+workspaceId: wk_oEztfzJCCq
+folderId: fl_admin
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body: {}
+bodyType: null
+description: ''
+headers: []
+method: GET
+name: Stats
+sortPriority: 1000.0
+url: http://${[ API ]}/admin/stats
+urlParameters: []

@@ -1,0 +1,86 @@
+services:
+  # 1. Base de données isolée (Uniquement pour le dev)
+  database:
+    image: mariadb:latest
+    container_name: mda-database-dev
+    environment:
+      MARIADB_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+      MARIADB_DATABASE: ${MYSQL_DATABASE}
+      MARIADB_USER: ${MYSQL_USER}
+      MARIADB_PASSWORD: ${MYSQL_PASSWORD}
+    ports:
+      - "10003:3306"
+    volumes:
+      - mda_data_dev:/var/lib/mysql
+    networks:
+      - mda-network-dev
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+
+  # 2. Backend C# REST API
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: mda-backend-dev
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__DefaultConnection=Server=database;Database=${MYSQL_DATABASE};User=${MYSQL_USER};Password=${MYSQL_PASSWORD};
+      - CORS_ALLOWED_ORIGINS=http://localhost:10002
+      - RESEND_API_KEY=${RESEND_API_KEY}
+    ports:
+      - "10001:8080"
+    volumes:
+      - mda_uploads_dev:/app/wwwroot/uploads
+    depends_on:
+      database:
+        condition: service_healthy
+    networks:
+      - mda-network-dev
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "test", "-e", "/app/MDARestAPI.dll"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+  # 3. Frontend Vue.js - Mode Développement (Votre configuration)
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.dev
+    container_name: mda-frontend-dev
+    environment:
+      - VITE_API_URL=${API_URL}
+    ports:
+      - "10002:5173"
+    depends_on:
+      backend:
+        condition: service_healthy
+    volumes:
+      - ./frontend/src:/app/src:cached
+      - ./frontend/public:/app/public:cached
+      - ./frontend/index.html:/app/index.html:cached
+      - ./frontend/vite.config.ts:/app/vite.config.ts:cached
+      - ./frontend/tsconfig.json:/app/tsconfig.json:cached
+      - ./frontend/tsconfig.app.json:/app/tsconfig.app.json:cached
+      - ./frontend/package.json:/app/package.json:cached
+      - /app/node_modules
+    networks:
+      - mda-network-dev
+    restart: unless-stopped
+    command: npm run dev -- --host 0.0.0.0
+
+volumes:
+  mda_data_dev:
+  mda_uploads_dev:
+
+networks:
+  mda-network-dev:
+    driver: bridge

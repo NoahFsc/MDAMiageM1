@@ -1,0 +1,31 @@
+type: http_request
+model: http_request
+id: rq_updateUserMe
+createdAt: 2026-02-16T21:34:00
+updatedAt: 2026-04-02T18:50:30.694828100
+workspaceId: wk_oEztfzJCCq
+folderId: fl_8emZqWFnBK
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body:
+  text: |-
+    {
+      "firstName": "SaraUpdated",
+      "street" : "54 quai de la Rapée",
+      "city": "Paris",
+      "postalCode": "75012"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: hdr_update_ct
+method: PUT
+name: Me
+sortPriority: 2000.0
+url: http://${[ API ]}/users/me
+urlParameters: []

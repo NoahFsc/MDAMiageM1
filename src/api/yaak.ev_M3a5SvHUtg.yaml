@@ -1,0 +1,22 @@
+type: environment
+model: environment
+id: ev_M3a5SvHUtg
+workspaceId: wk_oEztfzJCCq
+createdAt: 2026-02-15T16:57:21.178405200
+updatedAt: 2026-03-04T13:46:08.990104900
+name: Development
+public: true
+base: false
+parentModel: environment
+parentId: null
+variables:
+- enabled: true
+  name: API
+  value: localhost:10001/api
+  id: xXKbTHnnYP
+- enabled: true
+  name: TOKEN
+  value: ${[ response.body.path(request='rq_6WYuss8TBV', behavior='ttl', ttl='3600', result='first', join=b64'LCA', path=b64'JC50b2tlbg') ]}
+  id: EiEyY92iwa
+color: var(--success)
+sortPriority: 1000.0

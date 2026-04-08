@@ -1,0 +1,18 @@
+type: http_request
+model: http_request
+id: rq_getAllUnavailabilitiesByListing
+createdAt: 2026-03-18T10:30:00
+updatedAt: 2026-04-02T18:50:06.874837
+workspaceId: wk_oEztfzJCCq
+folderId: fl_unavailability
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: Get all unavailable dates for one listing (bookings + manual unavailabilities, next 3 months).
+headers: []
+method: GET
+name: Unavailabilities
+sortPriority: 1500.0
+url: http://${[ API ]}/unavailabilities/listings/1/allUnavailabilities
+urlParameters: []

@@ -1,0 +1,15 @@
+namespace MDADomain.Entities;
+
+public enum BookingStatus
+{
+    PENDING,
+    CONFIRMED,
+    CONFIRMED_PHOTO_REQUIRED,
+    CONFIRMED_PHOTO_SENT,
+    IN_PROGRESS,
+    IN_PROGRESS_PHOTO_REQUIRED,
+    IN_PROGRESS_PHOTO_SENT,
+    FINISHED,
+    CANCELED,
+    REFUSED,
+}

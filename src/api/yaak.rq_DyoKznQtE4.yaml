@@ -1,0 +1,49 @@
+type: http_request
+model: http_request
+id: rq_DyoKznQtE4
+createdAt: 2026-04-02T18:48:31.122700800
+updatedAt: 2026-04-02T18:48:53.917235200
+workspaceId: wk_oEztfzJCCq
+folderId: fl_beV7bvAdhs
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body:
+  form:
+  - enabled: true
+    id: MZd9ZTVsjt
+    name: title
+    value: Tondeuse électrique
+  - enabled: true
+    id: 8RXNqrqyi4
+    name: details
+    value: Tondeuse 1600W, largeur 37cm, bac 40L
+  - enabled: true
+    id: Fy0nyK5R4y
+    name: categoryId
+    value: '2'
+  - enabled: true
+    id: Dds62NR753
+    name: type
+    value: CLASSIC
+  - enabled: true
+    file: C:\Users\Noah\Downloads\chat1.webp
+    id: 56mHF5mqrA
+    name: photos
+  - enabled: true
+    file: C:\Users\Noah\Downloads\chat2.webp
+    id: P4IX22SXvb
+    name: photos
+  - enabled: true
+    id: jrGAsCX7az
+    name: ''
+    value: ''
+bodyType: null
+description: ''
+headers: []
+method: GET
+name: Listings by user
+sortPriority: 3333.3333333333335
+url: http://${[ API ]}/listings/user/1
+urlParameters: []

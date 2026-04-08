@@ -1,0 +1,33 @@
+type: http_request
+model: http_request
+id: rq_yYLRmB7EoB
+createdAt: 2026-03-24T12:23:48.740341400
+updatedAt: 2026-04-02T18:38:48.647620
+workspaceId: wk_oEztfzJCCq
+folderId: fl_2dxXzoR6wp
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+      "email": "sara@u-picardie.fr",
+      "token": "CfDJ8K%2BaRGFgw09Aj9Ousfn8D2pcZXIAG8hgpE5Mv8IzlYz7y%2BTfVFdDMfRDn7p0D%2B5zbBq9tTv7ZziMwIiK42DOwOjg0MkVIwKCHh3a%2B0GPkkdo3aWC8pgmGOFH5itO0yM5Psm0dmAMBevhSDcdg830RCsAMIExVxHHqtxkcAzFvJ7PiekXSh2gHjcn3u%2FErB4wg%2FX4Ld4eHHANMPnGVjF5q9HmPGonw5mgZGjcJdab%2FSOT",
+      "newPassword": "TestMDP1",
+      "confirmPassword": "TestMDP1"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: accept
+  value: '*/*'
+  id: null
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: null
+method: PUT
+name: New Password
+sortPriority: 3000.0
+url: http://${[ API ]}/auth/update-password
+urlParameters: []

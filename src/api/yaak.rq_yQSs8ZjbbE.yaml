@@ -1,0 +1,20 @@
+type: http_request
+model: http_request
+id: rq_yQSs8ZjbbE
+createdAt: 2026-02-01T15:58:03.248126
+updatedAt: 2026-04-02T18:38:08.483328900
+workspaceId: wk_oEztfzJCCq
+folderId: null
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body: {}
+bodyType: null
+description: ''
+headers: []
+method: GET
+name: healthcheck
+sortPriority: 0.0
+url: http://${[ API ]}/health
+urlParameters: []

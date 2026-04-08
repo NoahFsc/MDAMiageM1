@@ -1,0 +1,13 @@
+type: folder
+model: folder
+id: fl_jA47Wpk9uT
+createdAt: 2026-04-02T18:44:08.280020400
+updatedAt: 2026-04-03T11:46:24.428363300
+workspaceId: wk_oEztfzJCCq
+folderId: null
+authentication: {}
+authenticationType: null
+description: ''
+headers: []
+name: Category
+sortPriority: 4000.0

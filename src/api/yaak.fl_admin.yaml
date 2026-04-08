@@ -1,0 +1,13 @@
+type: folder
+model: folder
+id: fl_admin
+createdAt: 2026-03-27T12:00:00
+updatedAt: 2026-04-03T11:46:24.353157900
+workspaceId: wk_oEztfzJCCq
+folderId: null
+authentication: {}
+authenticationType: null
+description: ''
+headers: []
+name: Admin
+sortPriority: 1000.0

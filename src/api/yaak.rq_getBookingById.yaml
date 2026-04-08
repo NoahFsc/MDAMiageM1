@@ -1,0 +1,20 @@
+type: http_request
+model: http_request
+id: rq_getBookingById
+createdAt: 2026-03-18T12:00:00
+updatedAt: 2026-04-02T18:44:40.778048800
+workspaceId: wk_oEztfzJCCq
+folderId: fl_booking
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body: {}
+bodyType: null
+description: Recupere une reservation par son id.
+headers: []
+method: GET
+name: Booking by id
+sortPriority: 1000.0
+url: http://${[ API ]}/bookings/2
+urlParameters: []

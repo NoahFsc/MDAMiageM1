@@ -1,0 +1,20 @@
+type: http_request
+model: http_request
+id: rq_getConversationById
+createdAt: 2026-03-04T10:00:00
+updatedAt: 2026-03-23T15:30:39.351704900
+workspaceId: wk_oEztfzJCCq
+folderId: fl_K2iXQne7S7
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body: {}
+bodyType: null
+description: ''
+headers: []
+method: GET
+name: Conversation by id
+sortPriority: 2000.0
+url: http://${[ API ]}/conversations/3
+urlParameters: []

@@ -1,0 +1,13 @@
+type: folder
+model: folder
+id: fl_booking
+createdAt: 2026-03-09T12:00:00
+updatedAt: 2026-04-03T11:46:24.410374200
+workspaceId: wk_oEztfzJCCq
+folderId: null
+authentication: {}
+authenticationType: null
+description: ''
+headers: []
+name: Booking
+sortPriority: 3000.0

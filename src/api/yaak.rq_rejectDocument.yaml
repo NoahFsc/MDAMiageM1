@@ -1,0 +1,28 @@
+type: http_request
+model: http_request
+id: rq_rejectDocument
+createdAt: 2026-04-02T10:00:00
+updatedAt: 2026-04-02T10:00:00
+workspaceId: wk_oEztfzJCCq
+folderId: fl_admin
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body:
+  text: |-
+    {
+      "reason": "Document is unreadable"
+    }
+bodyType: application/json
+description: Reject a document by id with a reason (admin).
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: hdr_rejectDocument_ct
+method: PATCH
+name: Reject document
+sortPriority: 5000.0
+url: http://${[ API ]}/admin/documents/1/reject
+urlParameters: []

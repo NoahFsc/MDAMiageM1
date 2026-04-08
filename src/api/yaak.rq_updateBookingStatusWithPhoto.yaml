@@ -1,0 +1,37 @@
+type: http_request
+model: http_request
+id: rq_updateBookingStatusWithPhoto
+createdAt: 2026-03-16T12:00:00
+updatedAt: 2026-04-02T18:44:40.835348400
+workspaceId: wk_oEztfzJCCq
+folderId: fl_booking
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body:
+  form:
+  - enabled: true
+    id: booking_status_finished
+    name: status
+    value: FINISHED
+  - enabled: true
+    file: C:\Users\Lucas\Pictures\ZOMB EST DEVANT MOI.png
+    id: booking_photo_1
+    name: photos
+  - enabled: true
+    id: Tvs7DBexfj
+    name: ''
+    value: ''
+bodyType: multipart/form-data
+description: Met à jour le statut d'une réservation à FINISHED avec photo(s) justificative(s).
+headers:
+- enabled: true
+  name: Content-Type
+  value: multipart/form-data
+  id: hdr_updateBookingStatusWithPhoto_ct
+method: PATCH
+name: Booking status with photo
+sortPriority: 3000.0
+url: http://${[ API ]}/bookings/1/status
+urlParameters: []

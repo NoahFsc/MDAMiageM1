@@ -1,0 +1,37 @@
+type: http_request
+model: http_request
+id: rq_WysCWrEaBY
+createdAt: 2026-04-03T12:18:40.736493500
+updatedAt: 2026-04-03T12:32:06.238166900
+workspaceId: wk_oEztfzJCCq
+folderId: fl_8emZqWFnBK
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body:
+  form:
+  - enabled: true
+    id: 2ICUJreA5c
+    name: type
+    value: IDENTITY_CARD
+  - enabled: true
+    file: C:\Users\Noah\Downloads\timbre.pdf
+    id: WqeTnCmEpP
+    name: file
+  - enabled: true
+    id: TdcAD94d6w
+    name: ''
+    value: ''
+bodyType: multipart/form-data
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: multipart/form-data
+  id: d7JI5QH9Hd
+method: POST
+name: Documents
+sortPriority: 2000.001
+url: http://${[ API ]}/users/me/documents
+urlParameters: []

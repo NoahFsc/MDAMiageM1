@@ -1,0 +1,28 @@
+type: http_request
+model: http_request
+id: rq_createConversation
+createdAt: 2026-03-04T10:00:00
+updatedAt: 2026-03-23T15:30:39.340078500
+workspaceId: wk_oEztfzJCCq
+folderId: fl_K2iXQne7S7
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body:
+  text: |-
+    {
+      "listingId": 1
+    }
+bodyType: application/json
+description: 'Seul listingId est requis: borrowerId vient du token JWT et le owner est déduit de l''annonce.'
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: hdr_createConversation_ct
+method: POST
+name: Conversation
+sortPriority: 1000.0
+url: http://${[ API ]}/conversations
+urlParameters: []

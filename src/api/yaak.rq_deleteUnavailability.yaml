@@ -1,0 +1,20 @@
+type: http_request
+model: http_request
+id: rq_deleteUnavailability
+createdAt: 2026-03-18T10:00:00
+updatedAt: 2026-04-02T18:50:21.655160500
+workspaceId: wk_oEztfzJCCq
+folderId: fl_unavailability
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body: {}
+bodyType: null
+description: Delete a manual unavailability by id.
+headers: []
+method: DELETE
+name: Unavailability
+sortPriority: 4000.0
+url: http://${[ API ]}/unavailabilities/1
+urlParameters: []

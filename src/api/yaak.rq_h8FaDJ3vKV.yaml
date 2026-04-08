@@ -1,0 +1,23 @@
+type: http_request
+model: http_request
+id: rq_h8FaDJ3vKV
+createdAt: 2026-03-10T09:13:55.655536700
+updatedAt: 2026-04-02T18:44:16.479428200
+workspaceId: wk_oEztfzJCCq
+folderId: fl_jA47Wpk9uT
+authentication:
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body: {}
+bodyType: null
+description: ''
+headers:
+- enabled: true
+  name: accept
+  value: '*/*'
+  id: null
+method: GET
+name: Categories
+sortPriority: 0.0
+url: http://${[ API ]}/categories
+urlParameters: []

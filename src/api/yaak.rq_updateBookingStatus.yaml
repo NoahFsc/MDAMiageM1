@@ -1,0 +1,33 @@
+type: http_request
+model: http_request
+id: rq_updateBookingStatus
+createdAt: 2026-03-09T12:00:00
+updatedAt: 2026-04-02T18:44:40.811283400
+workspaceId: wk_oEztfzJCCq
+folderId: fl_booking
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body:
+  form:
+  - enabled: true
+    id: booking_status
+    name: status
+    value: CANCELED
+  - enabled: true
+    id: FqBv5PKrrd
+    name: ''
+    value: ''
+bodyType: multipart/form-data
+description: Met a jour le statut d'une reservation (PENDING, CONFIRMED, FINISHED, CANCELED, REFUSED, IN_PROGRESS, COMPLETED).
+headers:
+- enabled: true
+  name: Content-Type
+  value: multipart/form-data
+  id: hdr_updateBookingStatus_ct
+method: PATCH
+name: Booking status
+sortPriority: 2000.0
+url: http://${[ API ]}/bookings/1/status
+urlParameters: []

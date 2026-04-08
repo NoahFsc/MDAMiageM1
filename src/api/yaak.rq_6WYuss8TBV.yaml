@@ -1,0 +1,27 @@
+type: http_request
+model: http_request
+id: rq_6WYuss8TBV
+createdAt: 2026-02-15T16:50:22.448359500
+updatedAt: 2026-04-03T12:20:09.180740200
+workspaceId: wk_oEztfzJCCq
+folderId: fl_2dxXzoR6wp
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+      "email": "terriers616dz@gmail.com",
+      "password": "Password123"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: ZRxTwkMMI0
+method: POST
+name: Login
+sortPriority: 1000.0
+url: http://${[ API ]}/auth/login
+urlParameters: []

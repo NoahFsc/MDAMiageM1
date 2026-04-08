@@ -1,0 +1,12 @@
+# Environment variables
+.env
+.env.dev
+
+# IDE
+.idea/
+.vscode/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db

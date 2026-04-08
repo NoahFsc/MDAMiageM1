@@ -1,0 +1,30 @@
+type: http_request
+model: http_request
+id: rq_createUnavailability
+createdAt: 2026-03-18T10:00:00
+updatedAt: 2026-04-02T18:49:48.392297800
+workspaceId: wk_oEztfzJCCq
+folderId: fl_unavailability
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body:
+  text: |-
+    {
+      "listingId": 1,
+      "startDate": "2026-04-21T09:00:00Z",
+      "endDate": "2026-04-23T18:00:00Z"
+    }
+bodyType: application/json
+description: Create a manual unavailability for a listing owned by current user.
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: hdr_createUnavailability_ct
+method: POST
+name: Unavailability
+sortPriority: 1000.0
+url: http://${[ API ]}/unavailabilities
+urlParameters: []

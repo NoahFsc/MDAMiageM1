@@ -1,0 +1,31 @@
+type: http_request
+model: http_request
+id: rq_kFq7cF9eJf
+createdAt: 2026-03-31T19:51:55.457956600
+updatedAt: 2026-04-02T18:50:30.763038
+workspaceId: wk_oEztfzJCCq
+folderId: fl_8emZqWFnBK
+authentication:
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body:
+  text: |-
+    {
+      "password": "Password123"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: accept
+  value: '*/*'
+  id: null
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: null
+method: DELETE
+name: User
+sortPriority: 6000.0
+url: http://${[ API ]}/users/1
+urlParameters: []

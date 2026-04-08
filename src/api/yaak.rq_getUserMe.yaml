@@ -1,0 +1,20 @@
+type: http_request
+model: http_request
+id: rq_getUserMe
+createdAt: 2026-02-16T21:34:00
+updatedAt: 2026-04-02T18:50:30.658580800
+workspaceId: wk_oEztfzJCCq
+folderId: fl_8emZqWFnBK
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body: {}
+bodyType: null
+description: ''
+headers: []
+method: GET
+name: Me
+sortPriority: 1000.0
+url: http://${[ API ]}/users/me
+urlParameters: []

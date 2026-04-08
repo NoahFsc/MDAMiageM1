@@ -1,0 +1,39 @@
+type: http_request
+model: http_request
+id: rq_28ATVofJKJ
+createdAt: 2026-03-05T13:51:34.463317
+updatedAt: 2026-04-02T18:49:16.297371700
+workspaceId: wk_oEztfzJCCq
+folderId: fl_beV7bvAdhs
+authentication:
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body: {}
+bodyType: null
+description: ''
+headers:
+- enabled: true
+  name: accept
+  value: '*/*'
+  id: null
+method: GET
+name: Search
+sortPriority: 4333.333333333333
+url: http://${[ API ]}/listings/search
+urlParameters:
+- enabled: false
+  name: q
+  value: P
+  id: tyzwwtCvBZ
+- enabled: false
+  name: categoryId
+  value: '3'
+  id: kh5JnHQib4
+- enabled: false
+  name: distance
+  value: '0.49'
+  id: jRCXjpxY9C
+- enabled: true
+  name: ''
+  value: ''
+  id: jdxREUsux6

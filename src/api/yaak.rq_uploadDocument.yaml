@@ -1,0 +1,37 @@
+type: http_request
+model: http_request
+id: rq_uploadDocument
+createdAt: 2026-04-02T10:00:00
+updatedAt: 2026-04-02T10:00:00
+workspaceId: wk_oEztfzJCCq
+folderId: fl_mhsH69Azjf
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body:
+  form:
+  - enabled: true
+    id: doc_type
+    name: type
+    value: IDENTITY_CARD
+  - enabled: true
+    file: C:\Users\Public\Documents\sample-document.pdf
+    id: doc_file
+    name: file
+  - enabled: true
+    id: doc_form_end
+    name: ''
+    value: ''
+bodyType: multipart/form-data
+description: Upload a new user document.
+headers:
+- enabled: true
+  name: Content-Type
+  value: multipart/form-data
+  id: hdr_uploadDocument_ct
+method: POST
+name: Upload document
+sortPriority: 5000.0
+url: http://${[ API ]}/users/me/documents
+urlParameters: []

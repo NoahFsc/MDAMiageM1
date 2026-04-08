@@ -1,0 +1,58 @@
+services:
+  backend:
+    image: ${DOCKER_USERNAME}/${DOCKERHUB_PROJECT_NAME}-backend:latest
+    container_name: mda-backend
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__DefaultConnection=Server=${MYSQL_HOST};Database=${MYSQL_DATABASE};User=${MYSQL_USER};Password=${MYSQL_PASSWORD};
+      - CORS_ALLOWED_ORIGINS=https://${DOMAIN_FRONTEND}
+      - RESEND_API_KEY=${RESEND_API_KEY}
+    volumes:
+      - mda_uploads:/app/wwwroot/uploads
+    networks:
+      - db-network
+      - webproxy
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.mda-backend.rule=Host(`${DOMAIN_BACKEND}`)"
+      - "traefik.http.services.mda-backend.loadbalancer.server.port=8080"
+      - "traefik.docker.network=webproxy"
+    healthcheck:
+      test: ["CMD", "test", "-e", "/app/MDARestAPI.dll"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+  frontend:
+    image: ${DOCKER_USERNAME}/${DOCKERHUB_PROJECT_NAME}-frontend:latest
+    container_name: mda-frontend
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - webproxy
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.mda-frontend.rule=Host(`${DOMAIN_FRONTEND}`)"
+      - "traefik.http.services.mda-frontend.loadbalancer.server.port=8080"
+      - "traefik.docker.network=webproxy"
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8080/ || exit 1"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+
+volumes:
+  mda_uploads:
+
+networks:
+  webproxy:
+    external: true
+  db-network:
+    external: true

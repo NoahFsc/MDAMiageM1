@@ -1,0 +1,28 @@
+type: http_request
+model: http_request
+id: rq_updateAdminCategory
+createdAt: 2026-04-03T12:00:00
+updatedAt: 2026-04-03T12:00:00
+workspaceId: wk_oEztfzJCCq
+folderId: fl_admin
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body:
+  text: |-
+    {
+      "label": "Catégorie modifiée"
+    }
+bodyType: application/json
+description: Update a category by id (admin).
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: hdr_updateAdminCategory_ct
+method: PUT
+name: Update category
+sortPriority: 3200.0
+url: http://${[ API ]}/admin/categories/1
+urlParameters: []

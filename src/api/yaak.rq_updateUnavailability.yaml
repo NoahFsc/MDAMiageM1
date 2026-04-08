@@ -1,0 +1,29 @@
+type: http_request
+model: http_request
+id: rq_updateUnavailability
+createdAt: 2026-03-18T10:00:00
+updatedAt: 2026-04-02T18:50:18.701897900
+workspaceId: wk_oEztfzJCCq
+folderId: fl_unavailability
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body:
+  text: |-
+    {
+      "startDate": "2026-04-22T09:00:00Z",
+      "endDate": "2026-04-24T18:00:00Z"
+    }
+bodyType: application/json
+description: Update a manual unavailability by id.
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: hdr_updateUnavailability_ct
+method: PUT
+name: Unavailability
+sortPriority: 3000.0
+url: http://${[ API ]}/unavailabilities/1
+urlParameters: []

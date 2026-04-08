@@ -1,0 +1,20 @@
+type: http_request
+model: http_request
+id: rq_deleteReviewByAdmin
+createdAt: 2026-03-28T00:00:00
+updatedAt: 2026-04-02T18:41:09.842260600
+workspaceId: wk_oEztfzJCCq
+folderId: fl_admin
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body: {}
+bodyType: null
+description: Supprime un avis via l'admin a partir de l'id de reservation.
+headers: []
+method: DELETE
+name: Review
+sortPriority: 2000.0
+url: http://${[ API ]}/admin/reviews/2
+urlParameters: []

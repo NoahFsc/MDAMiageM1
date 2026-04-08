@@ -1,0 +1,35 @@
+type: http_request
+model: http_request
+id: rq_testSendEmail
+createdAt: 2026-03-22T12:00:00
+updatedAt: 2026-03-23T15:20:33.050393800
+workspaceId: wk_oEztfzJCCq
+folderId: fl_LX8XWYbjvT
+authentication: {}
+authenticationType: null
+body:
+  form:
+  - enabled: true
+    id: NQMDuhskgp
+    name: Motif
+    value: Problème technique
+  - enabled: true
+    id: Q8ErGfryfp
+    name: Message
+    value: Message de test !
+  - enabled: true
+    id: JJuFTPM6B4
+    name: ''
+    value: ''
+bodyType: multipart/form-data
+description: '[TEST] Envoi d''un email via HealthController'
+headers:
+- enabled: true
+  name: Content-Type
+  value: multipart/form-data
+  id: 2daxFMvm4h
+method: POST
+name: Contact
+sortPriority: 0.0
+url: http://${[ API ]}/contact
+urlParameters: []

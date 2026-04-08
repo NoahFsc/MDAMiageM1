@@ -1,0 +1,20 @@
+type: http_request
+model: http_request
+id: rq_gP853zj8GX
+createdAt: 2026-04-02T18:43:17.768980300
+updatedAt: 2026-04-02T18:43:23.910263700
+workspaceId: wk_oEztfzJCCq
+folderId: fl_admin
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body: {}
+bodyType: null
+description: ''
+headers: []
+method: GET
+name: Reviews
+sortPriority: 1000.001
+url: http://${[ API ]}/admin/reviews
+urlParameters: []

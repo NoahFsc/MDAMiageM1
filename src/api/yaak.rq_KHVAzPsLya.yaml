@@ -1,0 +1,20 @@
+type: http_request
+model: http_request
+id: rq_KHVAzPsLya
+createdAt: 2026-04-02T18:44:52.706705
+updatedAt: 2026-04-02T18:44:59.924121200
+workspaceId: wk_oEztfzJCCq
+folderId: fl_booking
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body: {}
+bodyType: null
+description: Recupere une reservation par son id.
+headers: []
+method: GET
+name: Booking photos
+sortPriority: 1000.001
+url: http://${[ API ]}/bookings/2/photos
+urlParameters: []

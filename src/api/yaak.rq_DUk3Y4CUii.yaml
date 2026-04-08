@@ -1,0 +1,30 @@
+type: http_request
+model: http_request
+id: rq_DUk3Y4CUii
+createdAt: 2026-03-24T11:00:40.769173300
+updatedAt: 2026-04-02T18:38:43.199726600
+workspaceId: wk_oEztfzJCCq
+folderId: fl_2dxXzoR6wp
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+      "email": "terriers616@gmail.com"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: accept
+  value: '*/*'
+  id: null
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: null
+method: POST
+name: Forgot Password
+sortPriority: 2000.0
+url: http://${[ API ]}/auth/forgot-password
+urlParameters: []

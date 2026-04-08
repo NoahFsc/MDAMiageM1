@@ -1,0 +1,20 @@
+type: http_request
+model: http_request
+id: rq_getMyDocuments
+createdAt: 2026-04-02T10:00:00
+updatedAt: 2026-04-02T10:00:00
+workspaceId: wk_oEztfzJCCq
+folderId: fl_mhsH69Azjf
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body: {}
+bodyType: null
+description: Get current user documents.
+headers: []
+method: GET
+name: Get my documents
+sortPriority: 4000.0
+url: http://${[ API ]}/users/me/documents
+urlParameters: []

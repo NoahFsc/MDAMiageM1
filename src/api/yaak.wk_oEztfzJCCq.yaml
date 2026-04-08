@@ -1,0 +1,15 @@
+type: workspace
+model: workspace
+id: wk_oEztfzJCCq
+createdAt: 2025-11-07T15:52:39.003153800
+updatedAt: 2026-02-15T16:40:24.560661
+authentication: {}
+authenticationType: null
+description: ''
+headers: []
+name: MDA
+encryptionKeyChallenge: null
+settingValidateCertificates: true
+settingFollowRedirects: true
+settingRequestTimeout: 0
+settingDnsOverrides: []

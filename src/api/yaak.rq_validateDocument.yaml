@@ -1,0 +1,20 @@
+type: http_request
+model: http_request
+id: rq_validateDocument
+createdAt: 2026-04-02T10:00:00
+updatedAt: 2026-04-02T10:00:00
+workspaceId: wk_oEztfzJCCq
+folderId: fl_admin
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body: {}
+bodyType: null
+description: Validate a document by id (admin).
+headers: []
+method: PATCH
+name: Validate document
+sortPriority: 4000.0
+url: http://${[ API ]}/admin/documents/1/validate
+urlParameters: []

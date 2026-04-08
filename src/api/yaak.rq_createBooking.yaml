@@ -1,0 +1,30 @@
+type: http_request
+model: http_request
+id: rq_createBooking
+createdAt: 2026-03-09T12:00:00
+updatedAt: 2026-04-02T18:44:40.743425600
+workspaceId: wk_oEztfzJCCq
+folderId: fl_booking
+authentication:
+  disabled: false
+  token: ${[ TOKEN ]}
+authenticationType: bearer
+body:
+  text: |-
+    {
+      "conversationId": 3,
+      "startDate": "2026-04-18T09:00:00Z",
+      "endDate": "2026-04-20T18:00:00Z"
+    }
+bodyType: application/json
+description: Cree une reservation pour une conversation existante.
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: hdr_createBooking_ct
+method: POST
+name: Booking
+sortPriority: 0.0
+url: http://${[ API ]}/bookings
+urlParameters: []

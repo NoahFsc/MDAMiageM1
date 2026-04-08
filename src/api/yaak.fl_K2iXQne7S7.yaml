@@ -1,0 +1,13 @@
+type: folder
+model: folder
+id: fl_K2iXQne7S7
+createdAt: 2026-03-04T15:04:48.453316100
+updatedAt: 2026-04-03T11:46:24.465963300
+workspaceId: wk_oEztfzJCCq
+folderId: null
+authentication: {}
+authenticationType: null
+description: ''
+headers: []
+name: Conversation
+sortPriority: 6000.0
